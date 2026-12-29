@@ -100,6 +100,5 @@ academic-project-website/
 ## Team
 
 - Jnith Chathurva
-- Theekshana Samadhi
 - Isitha Umayanaga
-- Sithumini A
+
